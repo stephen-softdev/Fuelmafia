@@ -29,11 +29,11 @@ const Scalability = () => {
         datasets: [{
             label: 'Daily Production Yield (Metric Tons)',
             data: [50, 200, 450, 750, 1000],
-            borderColor: '#D4AF37', // Industrial Gold
-            backgroundColor: 'rgba(212, 175, 55, 0.1)',
+            borderColor: '#FF4500', // Fiery Orange
+            backgroundColor: 'rgba(255, 69, 0, 0.1)',
             borderWidth: 3,
-            pointBackgroundColor: '#0A1128', // Deep Navy
-            pointBorderColor: '#D4AF37',
+            pointBackgroundColor: '#0B0E14', // Deep Navy
+            pointBorderColor: '#FF4500',
             pointBorderWidth: 2,
             pointRadius: 6,
             pointHoverRadius: 8,

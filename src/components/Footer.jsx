@@ -5,7 +5,10 @@ const Footer = () => {
         <footer className="footer">
             <div className="container">
                 <div className="footer-content">
-                    <div className="footer-logo">FUEL <span>MAFIA</span></div>
+                    <div className="footer-logo-container">
+                        <img src="/logo.png" alt="Fuel Mafia Logo" className="brand-logo footer-brand-logo" />
+                        <div className="footer-logo">FUEL <span>MAFIA</span></div>
+                    </div>
                     <p>Architecting Energy Independence through Advanced CTL Technologies.</p>
                 </div>
                 <div className="footer-bottom">

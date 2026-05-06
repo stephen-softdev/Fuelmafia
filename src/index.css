@@ -1,10 +1,10 @@
 :root {
     /* Color Palette */
-    --deep-navy: #0A1128;
-    --slate-grey: #3A405A;
+    --deep-navy: #0B0E14;
+    --slate-grey: #1A2235;
     --light-slate: #5C6784;
-    --industrial-gold: #D4AF37;
-    --gold-hover: #F3C93E;
+    --industrial-gold: #FF4500;
+    --gold-hover: #FF6A33;
     --white: #FFFFFF;
     --off-white: #F4F5F8;
     --border-color: rgba(255, 255, 255, 0.1);
@@ -170,6 +170,21 @@ p { margin-bottom: 1rem; color: var(--light-slate); }
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.logo-container, .footer-logo-container {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.brand-logo {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--industrial-gold);
+    box-shadow: 0 0 10px rgba(255, 69, 0, 0.4);
 }
 
 .logo {

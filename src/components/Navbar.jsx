@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-
+import logoImg from '../assets/fuel mafia.jpeg';
 const Navbar = () => {
     const [scrolled, setScrolled] = useState(false);
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -24,7 +24,10 @@ const Navbar = () => {
     return (
         <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
             <div className="container nav-container">
-                <div className="logo">FUEL <span>MAFIA</span></div>
+                <div className="logo-container">
+                    <img src={logoImg} alt="Fuel Mafia Logo" className="brand-logo" />
+                    <div className="logo">FUEL <span>MAFIA</span></div>
+                </div>
                 <ul className={`nav-links ${mobileMenuOpen ? 'active' : ''}`}>
                     <li><a href="#bergius" onClick={closeMenu}>Technology</a></li>
                     <li><a href="#moat" onClick={closeMenu}>Economic Moat</a></li>
